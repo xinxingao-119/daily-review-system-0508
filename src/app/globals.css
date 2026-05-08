@@ -3,6 +3,31 @@
 @tailwind utilities;
 
 :root {
+  /* 强制字体颜色为深灰色 */
+  --foreground-rgb: 17, 24, 39;
+  /* 强制背景颜色为浅灰色 */
+  --background-start-rgb: 243, 244, 246;
+  --background-end-rgb: 255, 255, 255;
+}
+
+/* 删除或注释掉下面的暗色模式配置 */
+/* @media (prefers-color-scheme: dark) {
+  :root {
+    --foreground-rgb: 255, 255, 255;
+    --background-start-rgb: 0, 0, 0;
+    --background-end-rgb: 0, 0, 0;
+  }
+} */
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: rgb(var(--background-start-rgb));
+}
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
   --foreground-rgb: 0, 0, 0;
   --background-start-rgb: 214, 219, 220;
   --background-end-rgb: 255, 255, 255;
